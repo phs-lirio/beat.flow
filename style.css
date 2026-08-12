@@ -864,5 +864,12 @@ audio {
     font-size: 24px;
 
     text-shadow: none;
+ 
+}
+.perfil-card {
+    display: none;
+}
 
+.perfil-card.ativo {
+    display: block;
 }
