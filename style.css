@@ -1,4 +1,9 @@
-@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&display=swap');
+
+
+/* =====================================================
+   RESET
+===================================================== */
 
 * {
     margin: 0;
@@ -7,11 +12,13 @@
     font-family: Arial, Helvetica, sans-serif;
 }
 
-/* =========================
-   🌌 FUNDO
-========================= */
+
+/* =====================================================
+   BODY
+===================================================== */
 
 body {
+
     background:
         radial-gradient(circle at center,
             #2b0000 0%,
@@ -19,222 +26,108 @@ body {
             #000000 100%);
 
     color: white;
-    height: 100vh;
-    overflow: hidden;
+
+    min-height: 100vh;
+
+    overflow-x: hidden;
+
 }
 
-/* =========================
-   📱 APP
-========================= */
-
-.app {
-    display: flex;
-    height: 100vh;
-}
-
-/* =========================
-   📂 MENU
-========================= */
-
-.sidebar {
-    width: 270px;
-
-    background: rgba(10, 0, 0, 0.96);
-
-    backdrop-filter: blur(12px);
-
-    border-right:
-        1px solid rgba(255, 0, 0, 0.2);
-
-    padding: 25px;
-
-    box-shadow:
-        0 0 25px rgba(255, 0, 0, 0.15);
-}
-
-.logo {
-    font-size: 35px;
-    font-weight: bold;
-
-    background:
-        linear-gradient(90deg,
-            #ff1a1a,
-            #ff6666);
-
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-
-    margin-bottom: 45px;
-
-    font-family: 'Orbitron', sans-serif;
-}
-
-/* =========================
-   🔘 MENU BOTÕES
-========================= */
-
-.menu button {
-
+html,
+body {
     width: 100%;
-    padding: 16px;
-    margin-bottom: 12px;
-
-    border: none;
-    border-radius: 14px;
-
-    background:
-        rgba(255, 255, 255, 0.05);
-
-    color: white;
-
-    text-align: left;
-
-    font-size: 15px;
-    font-weight: bold;
-
-    cursor: pointer;
-
-    transition: 0.3s;
+    min-height: 100%;
+    margin: 0;
+    padding: 0;
 }
 
-.menu button:hover {
 
-    transform: translateX(5px);
+/* =====================================================
+   LOGIN
+===================================================== */
 
-    background:
-        linear-gradient(90deg,
-            #cc0000,
-            #ff1a1a);
+#loginPage {
+    width: 100%;
+    min-height: 100vh;
 
-    box-shadow:
-        0 0 20px rgba(255, 0, 0, 0.5);
-}
+    display: none;
 
-/* =========================
-   📄 CONTEÚDO
-========================= */
-
-.content {
-    flex: 1;
-    padding: 35px;
-    overflow: auto;
-}
-
-/* =========================
-   🔝 TOPO
-========================= */
-
-.topbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-
-    margin-bottom: 35px;
-}
-
-.topbar h1 {
-    font-size: 38px;
-    font-family: 'Orbitron', sans-serif;
-    color: #ff1a1a !important;
-
-    background: none !important;
-    -webkit-background-clip: initial !important;
-    -webkit-text-fill-color: #ff1a1a !important;
-}
-
-.user {
-
-    background:
-        rgba(255, 255, 255, 0.05);
-
-    padding: 12px 22px;
-
-    border-radius: 30px;
-
-    border: 1px solid rgba(255, 0, 0, 0.2);
-
-    backdrop-filter: blur(10px);
-}
-
-/* =========================
-   🔐 LOGIN
-========================= */
-
-.logo-login {
-    display: flex;
     align-items: center;
     justify-content: center;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    z-index: 99999;
+}
+
+
+/* =====================================================
+   HOME
+===================================================== */
+
+#homePage {
+    display: none;
+    min-height: 100vh;
+}
+
+/* CAIXA DE LOGIN */
+
+.login-box {
+    width: 420px;
+    max-width: 90%;
+
+    background: rgba(5, 5, 5, 0.96);
+
+    padding: 45px;
+
+    border-radius: 28px;
+
+    text-align: center;
+
+    border: 1px solid rgba(255, 0, 0, 0.15);
+
+    box-shadow:
+        0 0 50px rgba(255, 0, 0, 0.35);
+}
+
+
+.logo-login {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
     gap: 12px;
 
     font-size: 42px;
 
     margin-bottom: 25px;
 
-    font-family: 'Orbitron', sans-serif;
+    font-family:
+        'Orbitron',
+        sans-serif;
 
-    background:
-        linear-gradient(90deg,
-            #ff1a1a,
-            #ffffff);
-
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+    color: #ff1a1a;
 
 }
 
+
 .logo-login img {
+
     width: 55px;
+
     height: 55px;
 
     object-fit: cover;
 
     border-radius: 50%;
+
 }
 
-.logo-login img {
-    width: 55px;
-    height: 55px;
-    object-fit: cover;
-}
-
-.login-box {
-
-    width: 420px;
-
-    background:
-        rgba(5, 5, 5, 0.96);
-
-    padding: 45px;
-
-    border-radius: 28px;
-
-    margin: 70px auto;
-
-    text-align: center;
-
-    border:
-        1px solid rgba(255, 0, 0, 0.15);
-
-    box-shadow:
-        0 0 50px rgba(255, 0, 0, 0.35);
-}
-
-.login-box h1 {
-
-    font-size: 42px;
-
-    margin-bottom: 25px;
-
-    font-family: 'Orbitron', sans-serif;
-
-    background:
-        linear-gradient(90deg,
-            #ff1a1a,
-            #ffffff);
-
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-}
 
 .login-box input {
 
@@ -244,7 +137,7 @@ body {
 
     margin: 12px 0;
 
-    border: none;
+    border: 1px solid rgba(255, 0, 0, 0.15);
 
     border-radius: 14px;
 
@@ -255,15 +148,19 @@ body {
 
     outline: none;
 
-    border:
-        1px solid rgba(255, 0, 0, 0.15);
+    font-family:
+        'Orbitron',
+        sans-serif;
 
-    font-family: 'Orbitron', sans-serif;
 }
+
 
 .login-box input::placeholder {
+
     color: #777;
+
 }
+
 
 .login-box button {
 
@@ -285,12 +182,15 @@ body {
     color: white;
 
     font-size: 16px;
+
     font-weight: bold;
 
     cursor: pointer;
 
     transition: 0.3s;
+
 }
+
 
 .login-box button:hover {
 
@@ -298,31 +198,435 @@ body {
 
     box-shadow:
         0 0 20px rgba(255, 0, 0, 0.45);
+
 }
 
-/* =========================
-   🎵 GRID
-========================= */
+
+.link {
+
+    color: #ff4d4d;
+
+    margin-top: 15px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+
+.link:hover {
+
+    color: white;
+
+}
+
+
+/* =====================================================
+   HOME
+===================================================== */
+
+#homePage {
+
+    display: none;
+
+    min-height: 100vh;
+
+}
+
+
+/* =====================================================
+   NAVBAR
+===================================================== */
+
+.custom-navbar {
+
+    position: relative;
+
+    z-index: 1000;
+
+    width: 100%;
+
+    background:
+        rgba(5, 0, 0, 0.98);
+
+    border-bottom:
+        1px solid rgba(255, 0, 0, 0.3);
+
+    box-shadow:
+        0 0 20px rgba(255, 0, 0, 0.15);
+
+    padding: 20px 40px;
+
+    font-family:
+        'Orbitron',
+        sans-serif;
+
+}
+
+
+.navbar-left {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+}
+
+
+/* =====================================================
+   LOGO BEATFLOW
+===================================================== */
+
+.logo-navbar {
+
+    display: flex !important;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 8px 15px !important;
+
+    font-size: 30px !important;
+
+    font-weight: 700 !important;
+
+    color: #ff1a1a !important;
+
+    -webkit-text-fill-color:
+        #ff1a1a !important;
+
+    background:
+        transparent !important;
+
+    border: none !important;
+
+    font-family:
+        'Orbitron',
+        sans-serif !important;
+
+}
+
+
+.logo-nav-img {
+
+    width: 55px;
+
+    height: 55px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 12px rgba(255, 0, 0, 0.5);
+
+}
+
+
+.logo-navbar::after {
+
+    margin-left: 8px;
+
+    border-top-color:
+        white !important;
+
+}
+
+
+/* =====================================================
+   USUÁRIO DA NAVBAR
+===================================================== */
+
+.usuario-navbar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    font-family: 'Orbitron', sans-serif;
+    font-size: 15px;
+    color: white;
+
+    white-space: nowrap;
+
+    text-shadow:
+        0 0 8px rgba(255, 0, 0, 0.5);
+}
+
+
+/* FOTO DO USUÁRIO NA NAVBAR */
+
+#fotoNavbar {
+    width: 38px;
+    height: 38px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 2px solid #ff1a1a;
+
+    box-shadow:
+        0 0 10px rgba(255, 0, 0, 0.5);
+
+    background: #111;
+}
+
+
+/* =====================================================
+   MENU
+===================================================== */
+
+.dropdown {
+
+    position: relative;
+
+    z-index: 1001;
+
+}
+
+
+.menu-beatflow {
+
+    position: absolute !important;
+
+    z-index: 99999 !important;
+
+    min-width: 300px;
+
+    margin-top: 10px !important;
+
+    padding: 15px;
+
+    background:
+        rgba(5, 0, 0, 0.98) !important;
+
+    border:
+        1px solid #ff1a1a !important;
+
+    border-radius: 20px !important;
+
+    box-shadow:
+        0 0 25px rgba(255, 0, 0, 0.35);
+
+    backdrop-filter: blur(15px);
+
+}
+
+
+.menu-beatflow .dropdown-item {
+
+    color: white !important;
+
+    font-family:
+        'Orbitron',
+        sans-serif;
+
+    font-size: 17px;
+
+    font-weight: 600;
+
+    padding: 15px 20px;
+
+    border-radius: 12px;
+
+    transition: 0.3s;
+
+}
+
+
+.menu-beatflow .dropdown-item:hover {
+
+    background:
+        linear-gradient(90deg,
+            #8b0000,
+            #ff1a1a) !important;
+
+    color: white !important;
+
+    transform:
+        translateX(5px);
+
+}
+
+
+.menu-beatflow .dropdown-divider {
+
+    border-color:
+        rgba(255, 0, 0, 0.4);
+
+}
+
+
+.sair-menu {
+
+    color:
+        #ff4d4d !important;
+
+}
+
+
+/* =====================================================
+   PESQUISA
+===================================================== */
+
+.pesquisa-container {
+
+    margin-left: auto;
+
+}
+
+
+.pesquisa-navbar {
+
+    width: 580px;
+
+    height: 55px;
+
+    background:
+        rgba(20, 0, 0, 0.95) !important;
+
+    border:
+        1px solid #ff1a1a !important;
+
+    border-radius: 30px !important;
+
+    color: white !important;
+
+    font-family:
+        'Orbitron',
+        sans-serif;
+
+    font-size: 17px;
+
+    padding:
+        12px 25px;
+
+    outline: none;
+
+    box-shadow:
+        0 0 15px rgba(255, 0, 0, 0.2);
+
+    transition: 0.3s;
+
+}
+
+
+.pesquisa-navbar::placeholder {
+
+    color: white !important;
+
+    opacity: 1 !important;
+
+}
+
+
+.pesquisa-navbar:focus {
+
+    border-color:
+        #ff3333 !important;
+
+    box-shadow:
+        0 0 20px rgba(255, 0, 0, 0.5) !important;
+
+}
+
+
+/* =====================================================
+   APP
+===================================================== */
+
+.app {
+
+    min-height:
+        calc(100vh - 96px);
+
+}
+
+
+.content {
+
+    width: 100%;
+
+    padding: 35px;
+
+    overflow-y: auto;
+
+    overflow-x: hidden;
+
+}
+
+
+/* =====================================================
+   TÍTULO
+===================================================== */
+
+.topbar {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    margin-bottom: 20px;
+
+}
+
+
+.titulo-beatflow {
+
+    font-size: 38px;
+
+    margin-bottom: 0;
+
+    font-family:
+        'Orbitron',
+        sans-serif;
+
+    font-weight: bold;
+
+    color:
+        #ff1a1a !important;
+
+}
+
+
+/* =====================================================
+   MÚSICAS
+===================================================== */
 
 .music-grid {
 
     display: grid;
 
     grid-template-columns:
-        repeat(auto-fill,
-            minmax(230px, 1fr));
+        repeat(auto-fit,
+            minmax(280px, 340px));
 
-    gap: 25px;
+    justify-content: center;
+
+    gap: 30px;
+
+    width: 100%;
+
+    padding:
+        20px 30px 120px;
+
 }
 
-/* =========================
-   💿 CARD
-========================= */
 
-.card {
+.beat-card {
+
+    width: 100%;
+
+    max-width: 340px;
 
     background:
-        rgba(255, 255, 255, 0.04);
+        rgba(15, 0, 0, 0.92);
 
     padding: 18px;
 
@@ -331,35 +635,58 @@ body {
     transition: 0.35s;
 
     border:
-        1px solid rgba(255, 0, 0, 0.08);
+        1px solid rgba(255, 0, 0, 0.15);
+
+    box-shadow:
+        0 0 20px rgba(255, 0, 0, 0.12);
+
+    backdrop-filter: blur(10px);
+
 }
 
-.card:hover {
+
+.beat-card:hover {
 
     transform:
         translateY(-8px) scale(1.02);
 
     box-shadow:
-        0 0 30px rgba(255, 0, 0, 0.25);
+        0 0 35px rgba(255, 0, 0, 0.35);
+
 }
 
-.card img {
+
+.beat-card img {
 
     width: 100%;
+
+    height: 250px;
+
+    object-fit: cover;
 
     border-radius: 16px;
 
     margin-bottom: 15px;
+
 }
 
-.card h3 {
+
+.beat-card h3 {
 
     margin-bottom: 15px;
 
-    font-size: 18px;
+    font-size: 20px;
+
+    color: white;
+
+    font-family:
+        'Orbitron',
+        sans-serif;
+
 }
 
-.card button {
+
+.beat-card button {
 
     width: 100%;
 
@@ -369,7 +696,7 @@ body {
 
     border: none;
 
-    border-radius: 12px;
+    border-radius: 18px;
 
     background:
         linear-gradient(90deg,
@@ -381,495 +708,991 @@ body {
     font-weight: bold;
 
     cursor: pointer;
-}
-
-/* =========================
-   🎧 PLAYER
-========================= */
-
-.player {
-
-    position: fixed;
-
-    bottom: 0;
-    left: 270px;
-    right: 0;
-
-    background:
-        rgba(10, 0, 0, 0.96);
-
-    padding: 18px;
 
     display: flex;
 
-    justify-content: space-between;
-
     align-items: center;
 
-    border-top:
-        1px solid rgba(255, 0, 0, 0.15);
-}
-
-.player-controls button {
-    width: 48px;
-    height: 48px;
-
-    border: none;
-    border-radius: 50%;
-
-    background: linear-gradient(145deg, #ff1a1a, #b30000);
-
-    color: white;
-    font-size: 18px;
-
-    cursor: pointer;
-
-    display: flex;
-    align-items: center;
     justify-content: center;
 
-    transition: 0.25s ease;
-
-    box-shadow:
-        0 0 10px rgba(255, 0, 0, 0.25),
-        inset 0 0 10px rgba(0, 0, 0, 0.4);
-}
-
-.player-controls button:hover {
-    transform: scale(1.12);
-
-    background: linear-gradient(145deg, #ff3333, #cc0000);
-
-    box-shadow:
-        0 0 18px rgba(255, 0, 0, 0.6);
-}
-
-.player-controls button:active {
-    transform: scale(0.95);
-}
-
-audio {
-    width: 380px;
-}
-
-/* =========================
-   LINKS
-========================= */
-
-.link {
-
-    color: #ff4d4d;
-
-    margin-top: 15px;
-
-    cursor: pointer;
-
-    transition: 0.3s;
-}
-
-.link:hover {
-    color: #ffffff;
-}
-
-.ut {
-
-    background:
-        linear-gradient(90deg,
-            #8b0000,
-            #ff0000) !important;
-}
-
-#homePage {
-    display: none;
-}
-
-/* NAVBAR */
-
-.custom-navbar {
-
-    background:
-        rgba(10, 0, 0, 0.96);
-
-    backdrop-filter: blur(12px);
-
-    border-bottom:
-        1px solid rgba(255, 0, 0, 0.2);
-
-    box-shadow:
-        0 0 25px rgba(255, 0, 0, 0.15);
-
-    padding: 15px 20px;
-    font-family: 'Orbitron', sans-serif;
-}
-
-
-.logo-navbar {
-
-    font-size: 30px;
-    font-weight: bold;
-
-    font-family: 'Orbitron', sans-serif;
-
-    background:
-        linear-gradient(90deg,
-            #ff1a1a);
-
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-}
-
-.logo-nav-img {
-
-    width: 42px;
-    height: 42px;
-
-    object-fit: cover;
-
-    border-radius: 50%;
-
-    box-shadow:
-        0 0 10px rgba(255, 0, 0, 0.4);
-}
-
-.nav-link {
-
-    color: white !important;
-
-    font-weight: bold;
-
-    transition: 0.3s;
-    font-family: 'Orbitron', sans-serif;
-}
-
-.nav-link:hover {
-
-    color: #ff1a1a !important;
-
-    transform: translateY(-2px);
-    font-family: 'Orbitron', sans-serif;
-}
-
-
-/* =========================
-   💿 CARD ESTILO BEATFLOW
-========================= */
-
-.beat-card {
-
-    background: rgba(15, 0, 0, 0.92);
-
-    padding: 18px;
-
-    border-radius: 22px;
-
-    transition: 0.35s;
-
-    border: 1px solid rgba(255, 0, 0, 0.15);
-
-    box-shadow: 0 0 20px rgba(255, 0, 0, 0.12);
-
-    backdrop-filter: blur(10px);
-}
-
-.beat-card:hover {
-
-    transform: translateY(-8px) scale(1.02);
-
-    box-shadow: 0 0 35px rgba(255, 0, 0, 0.35);
-}
-
-.beat-card img {
-
-    width: 100%;
-    height: 250px;
-
-    object-fit: cover;
-
-    border-radius: 16px;
-
-    margin-bottom: 15px;
-
-    border: 1px solid rgba(255, 255, 255, 0.08);
-}
-
-.beat-card h3 {
-
-    margin-bottom: 15px;
-
-    font-size: 20px;
-
-    color: white;
-
-    font-family: 'Orbitron', sans-serif;
-}
-
-.beat-card button {
-    width: 100%;
-    padding: 13px;
-
-    margin-top: 10px;
-
-    border: none;
-    border-radius: 18px;
-    /* 🔥 agora arredondado */
-
-    background: linear-gradient(90deg, #cc0000, #ff1a1a);
-
-    color: white;
-    font-weight: bold;
-
-    cursor: pointer;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
     gap: 8px;
 
     transition: 0.3s;
 
-    box-shadow: 0 0 10px rgba(255, 0, 0, 0.2);
 }
+
 
 .beat-card button:hover {
-    transform: scale(1.04);
-    box-shadow: 0 0 18px rgba(255, 0, 0, 0.5);
+
+    transform:
+        scale(1.04);
+
+    box-shadow:
+        0 0 18px rgba(255, 0, 0, 0.5);
+
 }
 
-.titulo-beatflow {
-    font-size: 38px;
-    margin-bottom: 25px;
-    font-family: 'Orbitron', sans-serif;
-    font-weight: bold;
 
-    color: #ff1a1a !important;
+/* =====================================================
+   MODAL DO PERFIL
+===================================================== */
 
-    background: none !important;
-    -webkit-text-fill-color: #ff1a1a !important;
+.perfil-modal {
+
+    display: none;
+
+    position: fixed;
+
+    top: 0;
+
+    left: 0;
+
+    width: 100%;
+
+    height: 100vh;
+
+    z-index: 999999;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 30px 20px;
+
+    background:
+        rgba(0, 0, 0, 0.82);
+
+    backdrop-filter:
+        blur(8px);
+
+    overflow-y: auto;
+
 }
 
-.pesquisa-navbar {
-    width: 400px;
 
-    background: rgba(20, 0, 0, 0.95) !important;
+.perfil-modal.ativo {
 
-    border: 1px solid #ff1a1a !important;
+    display: flex;
 
-    border-radius: 18px !important;
+}
 
-    color: #ffffff !important;
 
-    font-family: 'Orbitron', sans-serif;
+/* =====================================================
+   CARD DO PERFIL
+===================================================== */
+
+.perfil-card {
+
+    position: relative;
+
+    width: 420px;
+
+    max-width: 100%;
+
+    padding: 35px;
+
+    margin: auto;
+
+    background:
+        #0b0b0b;
+
+    color: white;
+
+    border:
+        1px solid #ff1a1a;
+
+    border-radius: 22px;
+
+    box-shadow:
+        0 0 20px rgba(255, 0, 0, 0.45),
+
+        0 0 60px rgba(255, 0, 0, 0.15);
+
+    animation:
+        aparecerPerfil 0.25s ease;
+
+}
+
+
+@keyframes aparecerPerfil {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            scale(0.9);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            scale(1);
+
+    }
+
+}
+
+
+/* =====================================================
+   FECHAR PERFIL
+===================================================== */
+
+.fechar-perfil {
+
+    position: absolute;
+
+    top: 15px;
+
+    right: 15px;
+
+    width: 35px;
+
+    height: 35px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background:
+        #ff1a1a;
+
+    color: white;
 
     font-size: 18px;
 
-    padding: 12px 20px;
+    cursor: pointer;
 
-    box-shadow: 0 0 15px rgba(255, 0, 0, 0.25);
+    transition: 0.3s;
+
+}
+
+
+.fechar-perfil:hover {
+
+    background:
+        #cc0000;
+
+    transform:
+        rotate(90deg) scale(1.1);
+
+}
+
+
+/* =====================================================
+   FOTO DO PERFIL
+===================================================== */
+
+.foto-perfil {
+
+    display: block;
+
+    width: 105px;
+
+    height: 105px;
+
+    object-fit: cover;
+
+    margin:
+        0 auto 18px;
+
+    border-radius: 50%;
+
+    border:
+        3px solid #ff1a1a;
+
+    box-shadow:
+        0 0 18px rgba(255, 0, 0, 0.5);
+
+}
+
+
+/* =====================================================
+   TÍTULO DO PERFIL
+===================================================== */
+
+.perfil-card h2 {
+
+    text-align: center;
+
+    margin-bottom: 25px;
+
+    font-family:
+        'Orbitron',
+        sans-serif;
+
+    color: white;
+
+}
+
+
+/* =====================================================
+   EMAIL
+===================================================== */
+
+.perfil-info {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 5px;
+
+    margin-bottom: 20px;
+
+    padding: 12px 15px;
+
+    background:
+        #151515;
+
+    border-radius: 10px;
+
+    border:
+        1px solid #2b2b2b;
+
+    text-align: center;
+
+}
+
+
+.perfil-label {
+
+    font-family:
+        'Orbitron',
+        sans-serif;
+
+    font-size: 12px;
+
+    color:
+        #ff1a1a;
+
+}
+
+
+/* =====================================================
+   CAMPOS
+===================================================== */
+
+.campo-perfil {
+
+    margin-bottom: 18px;
+
+}
+
+
+.campo-perfil label {
+
+    display: block;
+
+    margin-bottom: 7px;
+
+    text-align: center;
+
+    font-family:
+        'Orbitron',
+        sans-serif;
+
+    font-size: 13px;
+
+    color: white;
+
+}
+
+
+.campo-perfil input,
+.campo-perfil textarea {
+
+    width: 100%;
+
+    padding:
+        12px 14px;
+
+    border:
+        1px solid #333;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    background:
+        #151515;
+
+    color: white;
+
+    font-family:
+        'Orbitron',
+        sans-serif;
+
+    transition: 0.3s;
+
+}
+
+
+.campo-perfil input:focus,
+.campo-perfil textarea:focus {
+
+    border-color:
+        #ff1a1a;
+
+    box-shadow:
+        0 0 10px rgba(255, 0, 0, 0.25);
+
+}
+
+
+.campo-perfil input::placeholder,
+.campo-perfil textarea::placeholder {
+
+    color: #777;
+
+}
+
+
+.campo-perfil textarea {
+
+    resize: none;
+
+    min-height: 120px;
+
+}
+
+
+/* =====================================================
+   BOTÃO SALVAR PERFIL
+===================================================== */
+
+.btn-salvar-perfil {
+
+    width: 100%;
+
+    padding: 13px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(90deg,
+            #cc0000,
+            #ff1a1a);
+
+    color: white;
+
+    font-family:
+        'Orbitron',
+        sans-serif;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+
+.btn-salvar-perfil:hover {
+
+    background:
+        linear-gradient(90deg,
+            #ff1a1a,
+            #ff3333);
+
+    box-shadow:
+        0 0 15px rgba(255, 0, 0, 0.5);
+
+    transform:
+        translateY(-2px);
+
+}
+
+
+/* =====================================================
+   MENSAGEM FAVORITAS
+===================================================== */
+
+.mensagem-vazia {
+
+    margin-top: 20px;
+
+    font-size: 20px;
+
+}
+
+
+/* =====================================================
+   PLAYER
+===================================================== */
+
+#playerBar {
+
+    display: none;
+
+}
+
+
+.player {
+
+    position: fixed;
+
+    bottom: 15px;
+
+    left: 50%;
+
+    transform:
+        translateX(-50%);
+
+    width: 90%;
+
+    max-width: 1100px;
+
+    height: 80px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding:
+        10px 20px;
+
+    background:
+        rgba(15, 0, 0, 0.97);
+
+    border:
+        1px solid rgba(255, 0, 0, 0.5);
+
+    border-radius: 18px;
+
+    backdrop-filter:
+        blur(15px);
+
+    box-shadow:
+        0 0 25px rgba(255, 0, 0, 0.25);
+
+    z-index: 9999;
+
+    font-family:
+        'Orbitron',
+        sans-serif;
+
+}
+
+
+.player.ativo {
+
+    display: flex !important;
+
+}
+
+
+/* =====================================================
+   PLAYER ESQUERDA
+===================================================== */
+
+.player-left {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    width: 260px;
+
+}
+
+
+.player-left img {
+
+    width: 55px;
+
+    height: 55px;
+
+    object-fit: cover;
+
+    border-radius: 8px;
+
+}
+
+
+.player-text {
+
+    color: white;
+
+    font-family:
+        'Orbitron',
+        sans-serif;
+
+    font-size: 11px;
+
+    max-width: 150px;
+
+}
+
+
+/* =====================================================
+   PLAYER CENTRO
+===================================================== */
+
+.player-center {
+
+    flex: 1;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+
+.controls {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 12px;
+
+}
+
+
+.controls button {
+
+    width: 38px;
+
+    height: 38px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background:
+        transparent;
+
+    color: white;
+
+    cursor: pointer;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 18px;
+
+    transition: 0.2s;
+
+}
+
+
+.controls button:hover {
+
+    color:
+        #ff1a1a;
+
+    transform:
+        scale(1.1);
+
+}
+
+
+.play-btn {
+
+    width: 45px !important;
+
+    height: 45px !important;
+
+    background:
+        white !important;
+
+    color:
+        #000 !important;
+
+    font-size:
+        20px !important;
+
+}
+
+
+.play-btn:hover {
+
+    background:
+        #ff1a1a !important;
+
+    color:
+        white !important;
+
+}
+
+
+/* =====================================================
+   PROGRESSO
+===================================================== */
+
+#progress {
+
+    width: 450px;
+
+    max-width: 80%;
+
+    height: 4px;
+
+    margin-top: 5px;
+
+    accent-color:
+        #ff1a1a;
+
+    cursor: pointer;
+
+}
+
+
+/* =====================================================
+   VOLUME
+===================================================== */
+
+.player-right {
+
+    width: 180px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: flex-end;
+
+    gap: 8px;
+
+    color: white;
+
+}
+
+
+#volume {
+
+    width: 100px;
+
+    accent-color:
+        #ff1a1a;
+
+    cursor: pointer;
+
+}
+
+
+/* =====================================================
+   RESPONSIVO
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .custom-navbar {
+
+        padding:
+            15px 20px;
+
+    }
+
+    .pesquisa-navbar {
+
+        width: 350px;
+
+    }
+
+    .usuario-navbar {
+
+        font-size: 13px;
+
+    }
+
+    .player-left {
+
+        width: 200px;
+
+    }
+
+    #progress {
+
+        width: 250px;
+
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .custom-navbar {
+
+        flex-wrap: wrap;
+
+    }
+
+    .navbar-left {
+
+        width: 100%;
+
+        margin-bottom: 15px;
+
+    }
+
+    .pesquisa-container {
+
+        width: 100%;
+
+    }
+
+    .pesquisa-navbar {
+
+        width: 100%;
+
+    }
+
+    .player {
+
+        width: 95%;
+
+    }
+
+    .player-text {
+
+        display: none;
+
+    }
+
+    .player-left {
+
+        width: auto;
+
+    }
+
+    .player-right {
+
+        width: auto;
+
+    }
+
+    #progress {
+
+        width: 150px;
+
+    }
+
+}
+
+
+/* =========================
+   📷 FOTO DE PERFIL
+========================= */
+
+.foto-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.foto-container .btn-foto {
+    display: block;
+    width: auto;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* FOTO */
+
+.foto-perfil {
+    width: 120px;
+    height: 120px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 3px solid #ff1a1a;
+
+    box-shadow:
+        0 0 15px rgba(255, 0, 0, 0.5),
+        0 0 30px rgba(255, 0, 0, 0.2);
+
+    margin-bottom: 15px;
+
+    background: #111;
+}
+
+/* BOTÃO ESCOLHER FOTO */
+
+.btn-foto {
+
+    padding: 10px 18px;
+
+    border-radius: 12px;
+
+    border: 1px solid #ff1a1a;
+
+    background: rgba(255, 0, 0, 0.08);
+
+    color: white;
+
+    font-family: 'Orbitron', sans-serif;
+
+    font-size: 13px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.btn-foto:hover {
+
+    background: linear-gradient(90deg,
+            #8b0000,
+            #ff1a1a);
+
+    box-shadow:
+        0 0 15px rgba(255, 0, 0, 0.4);
+
+    transform: translateY(-2px);
+}
+
+
+/* =====================================================
+   CHAT
+===================================================== */
+
+.chat-container {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+.chat-container .titulo-beatflow {
+    margin-bottom: 25px;
+}
+
+.chat-box {
+    background: rgba(5, 5, 5, 0.95);
+    border: 1px solid #ff1a1a;
+    border-radius: 20px;
+    padding: 20px;
+
+    box-shadow:
+        0 0 25px rgba(255, 0, 0, 0.25);
+}
+
+.mensagens {
+    height: 400px;
+
+    overflow-y: auto;
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    background: #080808;
+
+    margin-bottom: 15px;
+}
+
+.mensagem-vazia {
+    text-align: center;
+    color: #777;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.chat-input {
+    display: flex;
+    gap: 10px;
+}
+
+.chat-input input {
+    flex: 1;
+
+    padding: 15px;
+
+    border-radius: 12px;
+
+    border: 1px solid #ff1a1a;
+
+    background: #111;
+
+    color: white;
+
+    font-family: 'Orbitron', sans-serif;
 
     outline: none;
 }
 
-.pesquisa-navbar::placeholder {
-    color: #ffffff !important;
-    opacity: 1 !important;
-}
-
-.pesquisa-navbar:focus {
-    background: rgba(30, 0, 0, 0.95) !important;
-
-    color: #ffffff !important;
-
-    border: 1px solid #ff3333 !important;
-
-    box-shadow: 0 0 20px rgba(255, 0, 0, 0.5) !important;
-}
-
-.player {
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    right: 0;
-
-    height: 95px;
-
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-
-    padding: 15px 35px;
-
-    background: rgba(10, 0, 0, 0.98);
-    border-top: 1px solid rgba(255, 0, 0, 0.3);
-
-    backdrop-filter: blur(15px);
-}
-
-/* ESQUERDA */
-.player-left button {
-
-    width: 45px;
-    height: 45px;
-
-    border: none;
-
-    border-radius: 50%;
-
-    background: #1b0000;
-
-    color: #ff1a1a;
-
-    cursor: pointer;
-
-    transition: .3s;
-
-}
-
-.player-left button:hover {
-
-    background: #ff1a1a;
-
-    color: white;
-
-}
-
-.player-left img {
-    width: 60px;
-    height: 60px;
-    border-radius: 12px;
-    object-fit: cover;
-}
-
-.player-text {
-    font-family: 'Orbitron', sans-serif;
-    font-size: 12px;
-}
-
-/* CENTRO */
-.player-center {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-
-.controls {
-    display: flex;
-    gap: 15px;
-    align-items: center;
-}
-
-.controls button {
-    width: 50px;
-    height: 50px;
-
-    border: none;
-    border-radius: 50%;
-
-    background: #1b0000;
-
-    color: #fff;
-
-    cursor: pointer;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    transition: .3s;
-}
-
-.controls button:hover {
-
-    background: #ff1a1a;
-
-    color: white;
-
-    transform: scale(1.1);
-
-}
-
-.play-btn {
-    font-size: 28px !important;
-    color: #ff1a1a;
-}
-
-/* PROGRESS BAR */
-#progress {
-    width: 400px;
-    margin-top: 5px;
-    accent-color: #ff1a1a;
-
-}
-
-#volume {
-
-    accent-color: #ff1a1a;
-
-}
-
-/* DIREITA */
-.player-right {
-    width: 200px;
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
-    gap: 10px;
-}
-
-.play-btn {
-
-    width: 70px !important;
-    height: 70px !important;
-
-    border-radius: 50%;
-
-    background: linear-gradient(180deg, #ff4040, #d30000);
-
-    color: white;
-
+.chat-input input:focus {
     box-shadow:
-        0 0 18px #ff0000,
-        inset 0 0 10px rgba(255, 255, 255, .15);
-
-    font-size: 30px !important;
+        0 0 10px rgba(255, 0, 0, 0.4);
 }
 
-.icon-play {
+.chat-input button {
+    width: 60px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: #ff1111;
 
     color: white;
 
-    margin-left: 4px;
+    font-size: 22px;
 
-    font-size: 24px;
-
-    text-shadow: none;
-
-}
-
-.perfil-card {
-    display: none;
-}
-
-.perfil-card.ativo {
-    display: block;
-}
-
-.btn-perfil {
-    background-color: #000000;
-    color: #ffffff;
-    border: 2px solid #ff0000 !important;
-    border-radius: 10px;
-    padding: 10px 18px;
-    font-weight: bold;
     cursor: pointer;
-    transition: 0.3s ease;
 
-    font-family: 'Orbitron', sans-serif !important;
+    transition: 0.2s;
 }
 
+.chat-input button:hover {
+    background: #ff3333;
 
-.btn-perfil:hover {
-    background-color: #ff0000;
-    color: #ffffff;
-    box-shadow: 0 0 12px rgba(255, 0, 0, 0.6);
+    transform: scale(1.05);
+}
+
+.minha-mensagem {
+    background: #e50909;
+
+    color: white;
+
+    padding: 10px 15px;
+
+    border-radius: 15px 15px 3px 15px;
+
+    width: fit-content;
+
+    max-width: 70%;
+
+    margin-left: auto;
+    margin-bottom: 10px;
+
+    font-family: 'Orbitron', sans-serif;
+}
+
+@media (max-height: 700px) {
+
+    .perfil-modal {
+
+        align-items: flex-start;
+
+        padding-top: 20px;
+
+        padding-bottom: 20px;
+    }
+
 }
